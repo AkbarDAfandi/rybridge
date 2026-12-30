@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rybridge"
+version = "0.1.0"
+description = "Linux HID bridge for the RongYuan/ROYUAN mouse web configurator"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+rybridge = "rybridge.__main__:main"
+
+[tool.setuptools]
+packages = ["rybridge"]
+
+[tool.setuptools.package-data]
+rybridge = ["schema.json", "devices.toml"]

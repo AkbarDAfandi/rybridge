@@ -1,0 +1,669 @@
+{
+ "messages": [
+  {
+   "msg": "AllList",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Data",
+     "type": "bytes",
+     "repeated": true,
+     "name": "Data"
+    },
+    {
+     "num": 2,
+     "acc": "ErrStr",
+     "type": "string",
+     "name": "errStr"
+    }
+   ]
+  },
+  {
+   "msg": "DJDev",
+   "oneof": [
+    1,
+    2
+   ],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Dev",
+     "type": "Device",
+     "name": "dev"
+    },
+    {
+     "num": 2,
+     "acc": "Danglecommondev",
+     "type": "DangleCommon",
+     "name": "danglecommondev"
+    }
+   ]
+  },
+  {
+   "msg": "DangleCommon",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Keyboard",
+     "type": "DangleStatus",
+     "name": "keyboard"
+    },
+    {
+     "num": 2,
+     "acc": "Mouse",
+     "type": "DangleStatus",
+     "name": "mouse"
+    },
+    {
+     "num": 3,
+     "acc": "Path",
+     "type": "string",
+     "name": "path"
+    },
+    {
+     "num": 5,
+     "acc": "KeyboardId",
+     "type": "uint32",
+     "name": "keyboardId"
+    },
+    {
+     "num": 6,
+     "acc": "MouseId",
+     "type": "uint32",
+     "name": "mouseId"
+    },
+    {
+     "num": 7,
+     "acc": "Vid",
+     "type": "uint32",
+     "name": "vid"
+    },
+    {
+     "num": 8,
+     "acc": "Pid",
+     "type": "uint32",
+     "name": "pid"
+    }
+   ]
+  },
+  {
+   "msg": "DangleStatus",
+   "oneof": [
+    1,
+    2
+   ],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Empty",
+     "type": "Empty",
+     "name": "empty"
+    },
+    {
+     "num": 2,
+     "acc": "Status",
+     "type": "Status24",
+     "name": "status"
+    }
+   ]
+  },
+  {
+   "msg": "DeleteItem",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Dbpath",
+     "type": "string",
+     "name": "dbpath"
+    },
+    {
+     "num": 2,
+     "acc": "Key",
+     "type": "bytes",
+     "name": "key"
+    }
+   ]
+  },
+  {
+   "msg": "Device",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Devtype",
+     "type": "enum",
+     "name": "devtype"
+    },
+    {
+     "num": 2,
+     "acc": "Is24",
+     "type": "bool",
+     "name": "Is24"
+    },
+    {
+     "num": 3,
+     "acc": "Path",
+     "type": "string",
+     "name": "path"
+    },
+    {
+     "num": 4,
+     "acc": "Id",
+     "type": "int32",
+     "name": "id"
+    },
+    {
+     "num": 5,
+     "acc": "Battery",
+     "type": "uint32",
+     "name": "battery"
+    },
+    {
+     "num": 6,
+     "acc": "Isonline",
+     "type": "bool",
+     "name": "Isonline"
+    },
+    {
+     "num": 7,
+     "acc": "Vid",
+     "type": "uint32",
+     "name": "vid"
+    },
+    {
+     "num": 8,
+     "acc": "Pid",
+     "type": "uint32",
+     "name": "pid"
+    }
+   ]
+  },
+  {
+   "msg": "DeviceList",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Devlist",
+     "type": "DJDev",
+     "repeated": true,
+     "name": "devlistList"
+    },
+    {
+     "num": 2,
+     "acc": "Type",
+     "type": "enum",
+     "name": "type"
+    }
+   ]
+  },
+  {
+   "msg": "Empty",
+   "oneof": [],
+   "fields": []
+  },
+  {
+   "msg": "GetAll",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Dbpath",
+     "type": "string",
+     "name": "dbpath"
+    }
+   ]
+  },
+  {
+   "msg": "GetItem",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Dbpath",
+     "type": "string",
+     "name": "dbpath"
+    },
+    {
+     "num": 2,
+     "acc": "Key",
+     "type": "bytes",
+     "name": "key"
+    }
+   ]
+  },
+  {
+   "msg": "InsertDb",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Dbpath",
+     "type": "string",
+     "name": "dbpath"
+    },
+    {
+     "num": 2,
+     "acc": "Key",
+     "type": "bytes",
+     "name": "key"
+    },
+    {
+     "num": 3,
+     "acc": "Value",
+     "type": "bytes",
+     "name": "value"
+    }
+   ]
+  },
+  {
+   "msg": "Item",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Value",
+     "type": "bytes",
+     "name": "value"
+    },
+    {
+     "num": 2,
+     "acc": "ErrStr",
+     "type": "string",
+     "name": "errStr"
+    }
+   ]
+  },
+  {
+   "msg": "MicrophoneMuteStatus",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "IsMute",
+     "type": "bool",
+     "name": "IsMute"
+    },
+    {
+     "num": 2,
+     "acc": "Err",
+     "type": "string",
+     "name": "err"
+    }
+   ]
+  },
+  {
+   "msg": "MuteMicrophone",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "NeedMute",
+     "type": "bool",
+     "name": "NeedMute"
+    }
+   ]
+  },
+  {
+   "msg": "OTAUpgrade",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Devpath",
+     "type": "string",
+     "name": "devpath"
+    },
+    {
+     "num": 2,
+     "acc": "FileBuf",
+     "type": "bytes",
+     "name": "fileBuf"
+    }
+   ]
+  },
+  {
+   "msg": "Progress",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Progress",
+     "type": "float",
+     "name": "Progress"
+    },
+    {
+     "num": 2,
+     "acc": "Err",
+     "type": "string",
+     "name": "err"
+    }
+   ]
+  },
+  {
+   "msg": "ReadMsg",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Devicepath",
+     "type": "string",
+     "name": "devicepath"
+    }
+   ]
+  },
+  {
+   "msg": "ResRead",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Err",
+     "type": "string",
+     "name": "err"
+    },
+    {
+     "num": 2,
+     "acc": "Msg",
+     "type": "bytes",
+     "name": "msg"
+    }
+   ]
+  },
+  {
+   "msg": "ResSend",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Err",
+     "type": "string",
+     "name": "err"
+    }
+   ]
+  },
+  {
+   "msg": "SendMsg",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Devicepath",
+     "type": "string",
+     "name": "devicepath"
+    },
+    {
+     "num": 2,
+     "acc": "Msg",
+     "type": "bytes",
+     "name": "msg"
+    },
+    {
+     "num": 3,
+     "acc": "Checksumtype",
+     "type": "enum",
+     "name": "checksumtype"
+    },
+    {
+     "num": 4,
+     "acc": "Dangledevtype",
+     "type": "enum",
+     "name": "dangledevtype"
+    }
+   ]
+  },
+  {
+   "msg": "SetLight",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Devicepath",
+     "type": "string",
+     "name": "devicepath"
+    },
+    {
+     "num": 2,
+     "acc": "Lighttype",
+     "type": "enum",
+     "name": "lighttype"
+    },
+    {
+     "num": 3,
+     "acc": "ScreenId",
+     "type": "uint32",
+     "name": "screenId"
+    },
+    {
+     "num": 4,
+     "acc": "Dangledevtype",
+     "type": "enum",
+     "name": "dangledevtype"
+    }
+   ]
+  },
+  {
+   "msg": "Status24",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Battery",
+     "type": "uint32",
+     "name": "battery"
+    },
+    {
+     "num": 2,
+     "acc": "IsOnline",
+     "type": "bool",
+     "name": "IsOnline"
+    }
+   ]
+  },
+  {
+   "msg": "SystemInfo",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "DiskSpaceTotal",
+     "type": "uint64",
+     "name": "diskSpaceTotal"
+    },
+    {
+     "num": 2,
+     "acc": "DiskSpceAvailable",
+     "type": "uint64",
+     "name": "diskSpceAvailable"
+    },
+    {
+     "num": 3,
+     "acc": "NetWorkTotalUp",
+     "type": "uint64",
+     "name": "netWorkTotalUp"
+    },
+    {
+     "num": 4,
+     "acc": "NetWorkTotalDown",
+     "type": "uint64",
+     "name": "netWorkTotalDown"
+    },
+    {
+     "num": 5,
+     "acc": "CpuTemperater",
+     "type": "float",
+     "name": "CpuTemperater"
+    },
+    {
+     "num": 6,
+     "acc": "MemTotal",
+     "type": "uint64",
+     "name": "memTotal"
+    },
+    {
+     "num": 7,
+     "acc": "MemUsed",
+     "type": "uint64",
+     "name": "memUsed"
+    },
+    {
+     "num": 8,
+     "acc": "CpuUsage",
+     "type": "float",
+     "name": "CpuUsage"
+    }
+   ]
+  },
+  {
+   "msg": "VenderMsg",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Msg",
+     "type": "bytes",
+     "name": "msg"
+    }
+   ]
+  },
+  {
+   "msg": "Version",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Baseversion",
+     "type": "string",
+     "name": "baseversion"
+    },
+    {
+     "num": 2,
+     "acc": "Timestamp",
+     "type": "string",
+     "name": "timestamp"
+    }
+   ]
+  },
+  {
+   "msg": "WeatherReq",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Language",
+     "type": "string",
+     "name": "language"
+    },
+    {
+     "num": 2,
+     "acc": "Address",
+     "type": "string",
+     "name": "address"
+    }
+   ]
+  },
+  {
+   "msg": "WeatherRes",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Res",
+     "type": "string",
+     "name": "res"
+    }
+   ]
+  },
+  {
+   "msg": "WirelessLoopStatus",
+   "oneof": [],
+   "fields": [
+    {
+     "num": 1,
+     "acc": "Lock",
+     "type": "bool",
+     "name": "Lock"
+    }
+   ]
+  }
+ ],
+ "enums": {
+  "DangleDevType": [
+   [
+    "DANGLEDEVTYPENONE",
+    0
+   ],
+   [
+    "KEYBOARD",
+    1
+   ],
+   [
+    "MOUSE",
+    2
+   ]
+  ],
+  "CheckSumType": [
+   [
+    "BIT7",
+    0
+   ],
+   [
+    "BIT8",
+    1
+   ],
+   [
+    "NONE",
+    2
+   ]
+  ],
+  "DeviceListChangeType": [
+   [
+    "INIT",
+    0
+   ],
+   [
+    "ADD",
+    1
+   ],
+   [
+    "REMOVE",
+    2
+   ],
+   [
+    "CHANGE",
+    3
+   ]
+  ],
+  "DeviceType": [
+   [
+    "YZWKEYBOARD",
+    0
+   ],
+   [
+    "YZWBOOT",
+    1
+   ],
+   [
+    "YZWVENDER",
+    2
+   ]
+  ],
+  "LightType": [
+   [
+    "MUSIC2",
+    0
+   ],
+   [
+    "SCREEN",
+    1
+   ],
+   [
+    "OTHER",
+    2
+   ]
+  ]
+ }
+}
